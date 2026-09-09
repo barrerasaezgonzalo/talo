@@ -103,3 +103,17 @@ npx knip
 Primera versión funcional.
 
 Talo permite completar el flujo completo desde la creación de un curso hasta su finalización, incluyendo sesiones, quizzes, historial y recomendaciones.
+
+## Capturas
+
+<img width="1551" height="892" alt="Captura desde 2026-09-09 08-16-00" src="https://github.com/user-attachments/assets/9f9a5667-6c60-40f0-85ce-515b2b9ae596" />
+<img width="1551" height="892" alt="Captura desde 2026-09-09 08-16-15" src="https://github.com/user-attachments/assets/fed4966a-9674-4880-8fe6-a4720f57b088" />
+<img width="1551" height="892" alt="Captura desde 2026-09-09 08-17-24" src="https://github.com/user-attachments/assets/4cccdcb7-20d5-4866-8ca9-bca176f1b718" />
+<img width="1551" height="892" alt="Captura desde 2026-09-09 08-18-05" src="https://github.com/user-attachments/assets/2d6c1e71-e56c-4ea9-988d-0312e1068386" />
+<img width="1551" height="892" alt="Captura desde 2026-09-09 08-18-17" src="https://github.com/user-attachments/assets/fb7c8216-5fbe-4458-a627-8668328c5ab8" />
+<img width="1551" height="892" alt="Captura desde 2026-09-09 08-18-29" src="https://github.com/user-attachments/assets/b29b1d1f-90ac-48b2-ac2b-5b4b55523dbf" />
+<img width="1551" height="892" alt="Captura desde 2026-09-09 08-18-51" src="https://github.com/user-attachments/assets/de84b4c2-868d-42d2-9231-6fb9dc01a42d" />
+<img width="1551" height="892" alt="Captura desde 2026-09-09 08-19-33" src="https://github.com/user-attachments/assets/5a6333f2-c731-4994-bb6f-e3e28e0ada4f" />
+
+## Vercel URL
+https://talo-plum.vercel.app/login

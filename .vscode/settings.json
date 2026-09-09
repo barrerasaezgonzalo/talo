@@ -1,0 +1,6 @@
+{
+  "timeline.pageSize": 500,
+  "timeline.pageOnScroll": false,
+  "workbench.commandPalette.history": 500,
+  "workbench.localHistory.maxFileEntries": 500
+}

@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Talo
 
-## Getting Started
+Talo es una aplicación de aprendizaje guiado que genera cursos personalizados con inteligencia artificial.
 
-First, run the development server:
+El usuario elige un tema, nivel y duración, y Talo construye una ruta de aprendizaje dividida en sesiones. Cada sesión incluye contenido educativo y un quiz para validar el avance.
+
+## Características
+
+- Generación de cursos personalizados con IA
+- Cursos organizados en sesiones secuenciales
+- Contenido educativo generado bajo demanda
+- Quiz por sesión
+- Progreso automático
+- Reintentos ilimitados
+- Historial de cursos completados y abandonados
+- Detalle de sesiones anteriores
+- Recomendaciones de nuevos cursos
+- Autenticación con Google
+- Diseño responsive
+
+## Flujo
+
+1. Elige qué quieres aprender.
+2. Selecciona tu nivel y cantidad de sesiones.
+3. Talo genera una ruta personalizada.
+4. Avanza por cada sesión.
+5. Completa el quiz con al menos un 80%.
+6. Desbloquea la siguiente sesión.
+7. Al completar el curso, recibe nuevas recomendaciones.
+
+## Tecnologías
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+- Groq
+- lucide-react
+- react-markdown
+- remark-gfm
+
+## Inteligencia artificial
+
+Talo utiliza modelos disponibles a través de Groq para generar:
+
+- estructura de los cursos
+- contenido de las sesiones
+- quizzes
+- recomendaciones de cursos relacionados
+
+## Base de datos
+
+Supabase se utiliza para:
+
+- autenticación
+- almacenamiento de cursos
+- sesiones
+- progreso
+- resultados de quiz
+- historial
+
+## Desarrollo local
+
+Instala las dependencias:
+
+```bash
+npm install
+```
+
+Crea un archivo `.env.local` con las variables necesarias:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+GROQ_API_KEY=
+```
+
+Inicia el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+La aplicación estará disponible en:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Verificación
 
-## Learn More
+Antes de publicar una nueva versión:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run lint
+npm run build
+npx knip
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Estado
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Primera versión funcional.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Talo permite completar el flujo completo desde la creación de un curso hasta su finalización, incluyendo sesiones, quizzes, historial y recomendaciones.

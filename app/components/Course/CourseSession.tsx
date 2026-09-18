@@ -13,6 +13,15 @@ export function CourseSession() {
   const session = course?.sessions.find((session) => session.id === params.id);
 
   useEffect(() => {
+    if (session?.title) {
+      const timer = setTimeout(() => {
+        document.title = session.title;
+      }, 50);
+      return () => clearTimeout(timer);
+    }
+  }, [params, session]);
+
+  useEffect(() => {
     if (!activeCourse) {
       router.replace("/");
     }
@@ -22,7 +31,7 @@ export function CourseSession() {
     return null;
   }
   const quizScore = Number(session.quizScore) || 0;
-  const quizLabel = `${quizScore > 0 ? "Reintentar" : "Realizar"} quiz (${quizScore}%)`;
+  const quizLabel = `${quizScore > 0 ? "Repetir" : "Realizar"} quiz (${quizScore}%)`;
   const markdownContent = session.content
     .replace(/\\n/g, "\n")
     .replace(/\\t/g, "\t");
@@ -179,6 +188,18 @@ export function CourseSession() {
               </ReactMarkdown>
             </div>
           </div>
+        </div>
+        <div className="flex mt-4">
+          <button
+            type="button"
+            disabled={loadingQuiz}
+            onClick={() => session && handleStartQuiz(session.id)}
+            className="flex ml-auto items-center gap-2 cursor-pointer text-sm font-medium text-neutral-400 transition hover:text-orange-400"
+          >
+            {" "}
+            <Brain className="hidden md:flex h-5 w-5 text-orange-400" />
+            {loadingQuiz ? "Generando quiz..." : quizLabel}
+          </button>
         </div>
       </div>
     </>

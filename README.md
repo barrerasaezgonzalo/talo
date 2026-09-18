@@ -116,4 +116,5 @@ Talo permite completar el flujo completo desde la creación de un curso hasta su
 <img width="1551" height="892" alt="Captura desde 2026-09-09 08-19-33" src="https://github.com/user-attachments/assets/5a6333f2-c731-4994-bb6f-e3e28e0ada4f" />
 
 ## Vercel URL
+
 https://talo-plum.vercel.app/login

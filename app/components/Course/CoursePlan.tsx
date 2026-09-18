@@ -1,6 +1,6 @@
 import { useCourse } from "@/app/hooks/useCourse";
 import { Clock, BookOpen, Unplug } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { CoursePlanItem } from "./CoursePlanItem";
 import { formatMinutes } from "@/app/utils";
 import { HomeForm } from "../Home/HomeForm";
@@ -14,6 +14,16 @@ export function CoursePlan() {
     completedSessions,
     handleAbandonCourse,
   } = useCourse();
+
+  useEffect(() => {
+    if (course?.title) {
+      const timer = setTimeout(() => {
+        document.title = course.title;
+      }, 50);
+      return () => clearTimeout(timer);
+    }
+  }, [course]);
+
   const title = activeCourse
     ? "¡Este es tu curso activo!"
     : "¡No tienes un curso activo!";

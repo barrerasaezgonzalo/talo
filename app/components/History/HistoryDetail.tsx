@@ -10,9 +10,19 @@ export function HistoryDetail() {
   const params = useParams<{ id: string }>();
   const [openSession, setOpenSession] = useState<string | null>(null);
   const course = courseHistory.find((c) => c.id === params.id);
+
   useEffect(() => {
     loadCourseHistory();
   }, [loadCourseHistory]);
+
+  useEffect(() => {
+    if (course?.title) {
+      const timer = setTimeout(() => {
+        document.title = course.title;
+      }, 50);
+      return () => clearTimeout(timer);
+    }
+  }, [course]);
 
   if (!course) {
     return null;

@@ -33,7 +33,9 @@ export function Footer() {
             suppressHydrationWarning
             key={topic}
             type="button"
-            onClick={() => handleSelectTopic(topic)}
+            onClick={(event) =>
+              handleSelectTopic(event.currentTarget.textContent)
+            }
             className="cursor-pointer rounded border border-neutral-700 bg-neutral-800 px-4 py-2 text-sm text-neutral-400 transition hover:border-neutral-600 hover:text-neutral-200"
           >
             {topic}

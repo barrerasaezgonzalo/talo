@@ -14,7 +14,7 @@ export function HomeHero() {
 
   return (
     <>
-      <h1 className="mb-4 mt-2 bg-gradient-to-r from-orange-400 via-orange-500 to-rose-500 bg-clip-text text-4xl font-semibold leading-tight tracking-tight text-transparent md:text-7xl">
+      <h1 className="mb-4 mt-2 bg-linear-to-r from-orange-400 via-orange-500 to-rose-500 bg-clip-text text-4xl font-semibold leading-tight tracking-tight text-transparent md:text-7xl">
         {title}
       </h1>
       <p className="mb-4 text-base leading-7 text-neutral-300 md:text-lg">

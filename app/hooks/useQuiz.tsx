@@ -141,11 +141,6 @@ export function useQuiz() {
         };
       });
 
-      if (data.completedCourse) {
-        router.replace(`/leave-course?status=completed&courseId=${course?.id}`);
-        return;
-      }
-
       setFinished(true);
     } catch (error) {
       showToast(

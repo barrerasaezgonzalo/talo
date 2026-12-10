@@ -35,6 +35,8 @@ export function CourseQuiz() {
   } = useQuiz();
 
   useEffect(() => {
+    if (finished) return;
+
     if (!course) {
       router.replace("/");
       return;
@@ -53,9 +55,15 @@ export function CourseQuiz() {
     if (!isValidQuiz || !question || !session) {
       router.replace("/course");
     }
-  }, [course, activeCourse, isValidQuiz, question, session, router]);
+  }, [course, activeCourse, isValidQuiz, question, session, router, finished]);
 
-  if (!course || !activeCourse || !isValidQuiz || !question || !session) {
+  if (
+    !course ||
+    (!activeCourse && !finished) ||
+    !isValidQuiz ||
+    !question ||
+    !session
+  ) {
     return null;
   }
 

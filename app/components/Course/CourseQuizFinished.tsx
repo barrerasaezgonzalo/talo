@@ -146,6 +146,21 @@ export function CourseQuizFinished({
               <ArrowRight size={18} />
             </button>
           )}
+
+          {passed && isLastSession && (
+            <button
+              type="button"
+              onClick={() =>
+                router.push(
+                  `/leave-course?status=completed&courseId=${course.id}`,
+                )
+              }
+              className="ml-auto flex cursor-pointer items-center gap-2 rounded-xl bg-orange-400 px-5 py-3 text-sm font-semibold text-neutral-950 transition hover:bg-orange-300"
+            >
+              Finalizar curso
+              <ArrowRight size={18} />
+            </button>
+          )}
         </div>
       </div>
 

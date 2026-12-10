@@ -12,7 +12,7 @@ export function HistoryEmpty({ hasActiveCourse }: HistoryEmptyProps) {
 
   return (
     <>
-      <h1 className="mb-8 mt-2 bg-gradient-to-r from-orange-400 via-orange-500 to-rose-500 bg-clip-text text-4xl font-semibold leading-tight tracking-tight text-transparent md:text-7xl">
+      <h1 className="mb-8 mt-2 bg-linear-to-r from-orange-400 via-orange-500 to-rose-500 bg-clip-text text-4xl font-semibold leading-tight tracking-tight text-transparent md:text-7xl">
         Tu historial comienza aquí
       </h1>
       <div className="flex flex-col rounded-lg border border-neutral-700 bg-neutral-800 p-6 shadow-xl md:p-8">

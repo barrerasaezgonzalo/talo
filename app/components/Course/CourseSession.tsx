@@ -38,7 +38,7 @@ export function CourseSession() {
 
   return (
     <>
-      <h1 className="mb-4 mt-2 bg-gradient-to-r from-orange-400 via-orange-500 to-rose-500 bg-clip-text text-4xl font-semibold leading-tight tracking-tight text-transparent md:text-7xl">
+      <h1 className="mb-4 mt-2 bg-linear-to-r from-orange-400 via-orange-500 to-rose-500 bg-clip-text text-4xl font-semibold leading-tight tracking-tight text-transparent md:text-7xl">
         {course?.title}
       </h1>
       <div className="mt-4 rounded-lg border border-neutral-700 bg-neutral-800 p-6 shadow-xl md:p-8">

@@ -7,6 +7,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/app/lib/supabase/server";
 import { Nav } from "../components/UI/Header/Nav";
 import { ScrollToTop } from "../components/UI/ScrollToTop";
+import { Dock } from "../components/UI/Dock";
 
 export default async function ProtectedLayout({
   children,
@@ -23,6 +24,9 @@ export default async function ProtectedLayout({
 
   return (
     <main className="min-h-screen bg-neutral-900 text-neutral-300">
+      <div className="group fixed left-0 top-1/2 z-50 -translate-y-1/2">
+        <Dock />
+      </div>
       <ToastProvider>
         <CourseProvider>
           <Header />
